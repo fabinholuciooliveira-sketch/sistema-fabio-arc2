@@ -1,0 +1,1 @@
+export const metadata={title:'Sistema Fabio ARC'}; export default function RootLayout({children}){return <html><body style={{margin:0,fontFamily:'Arial, sans-serif',background:'#000',color:'#fff'}}>{children}</body></html>}
